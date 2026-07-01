@@ -1,0 +1,69 @@
+F:\students\students\obj\Debug\net9.0-windows\students.csproj.AssemblyReference.cache
+F:\students\students\obj\Debug\net9.0-windows\MainWindow.baml
+F:\students\students\obj\Debug\net9.0-windows\MainWindow.g.cs
+F:\students\students\obj\Debug\net9.0-windows\App.g.cs
+F:\students\students\obj\Debug\net9.0-windows\students_MarkupCompile.cache
+F:\students\students\obj\Debug\net9.0-windows\students.g.resources
+F:\students\students\obj\Debug\net9.0-windows\students.GeneratedMSBuildEditorConfig.editorconfig
+F:\students\students\obj\Debug\net9.0-windows\students.AssemblyInfoInputs.cache
+F:\students\students\obj\Debug\net9.0-windows\students.AssemblyInfo.cs
+F:\students\students\obj\Debug\net9.0-windows\students.csproj.CoreCompileInputs.cache
+F:\students\students\bin\Debug\net9.0-windows\students.exe
+F:\students\students\bin\Debug\net9.0-windows\students.deps.json
+F:\students\students\bin\Debug\net9.0-windows\students.runtimeconfig.json
+F:\students\students\bin\Debug\net9.0-windows\students.dll
+F:\students\students\bin\Debug\net9.0-windows\students.pdb
+F:\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+F:\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.Bson.dll
+F:\students\students\obj\Debug\net9.0-windows\students.csproj.Up2Date
+F:\students\students\obj\Debug\net9.0-windows\students.dll
+F:\students\students\obj\Debug\net9.0-windows\refint\students.dll
+F:\students\students\obj\Debug\net9.0-windows\students.pdb
+F:\students\students\obj\Debug\net9.0-windows\students.genruntimeconfig.cache
+F:\students\students\obj\Debug\net9.0-windows\ref\students.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\students.exe
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\students.deps.json
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\students.runtimeconfig.json
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\students.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\students.pdb
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.csproj.AssemblyReference.cache
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students_MarkupCompile.cache
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.g.resources
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.AssemblyInfoInputs.cache
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.AssemblyInfo.cs
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.csproj.CoreCompileInputs.cache
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.csproj.Up2Date
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\refint\students.dll
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.pdb
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\students.genruntimeconfig.cache
+C:\Users\rayangostar pasargad\Desktop\students\students\obj\Debug\net9.0-windows\ref\students.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\students.exe
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\students.deps.json
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\students.runtimeconfig.json
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\students.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\students.pdb
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\bin\Debug\net9.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.csproj.AssemblyReference.cache
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students_MarkupCompile.cache
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.g.resources
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.AssemblyInfoInputs.cache
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.AssemblyInfo.cs
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.csproj.CoreCompileInputs.cache
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.csproj.Up2Date
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\refint\students.dll
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.pdb
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\students.genruntimeconfig.cache
+C:\Users\rayangostar pasargad\Music\students\students\students\obj\Debug\net9.0-windows\ref\students.dll
